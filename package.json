@@ -1,0 +1,28 @@
+{
+  "name": "@mfribeiro/card-kit",
+  "version": "1.0.0",
+  "description": "A configuration-driven Bootstrap card enhancement library providing metric cards, stat cards, actions, theming, and state management",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js",
+    "./css/*": "./src/css/*"
+  },
+  "files": [
+    "src/"
+  ],
+  "keywords": [
+    "bootstrap",
+    "cards",
+    "dashboard",
+    "widgets",
+    "metrics",
+    "stats"
+  ],
+  "author": "mfribeiro",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mfribeiro53/card-kit.git"
+  }
+}
